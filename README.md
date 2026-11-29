@@ -14,14 +14,16 @@ Official setup notes: [Raven MeshCore wiki](https://github.com/kn6plv/Raven/wiki
 
 ![MeshCore bridge wiring](images/meshcore-bridge-wiring.jpg)
 
+The Raspberry Pi 4 in the picture is a photograph of the board (Laserlicht, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). The PoE HAT is drawn on the GPIO header.
+
 | Cable | From | To | What it carries |
 | --- | --- | --- | --- |
 | Ethernet | AREDN node LAN jack | PoE injector DATA jack | LAN data |
-| Ethernet | PoE injector POE jack | Raspberry Pi PoE HAT RJ45 | LAN data and power |
+| Ethernet | PoE injector POE jack | Raspberry Pi 4 RJ45 | LAN data and power |
 | USB | Raspberry Pi USB-A | RAK19007 USB-C | Power and programming (`/dev/ttyACM0`) |
 | 3-wire ribbon | Raspberry Pi GPIO | WisBlock UART1 | Packet serial (`/dev/ttyS0`, 115200 baud) |
 
-Plug the powered Ethernet cable into the HAT's RJ45 jack.
+Plug the powered Ethernet cable into the Pi's RJ45 jack. The PoE HAT takes power from the 4-pin header beside that jack.
 
 The ribbon is 3.3 V UART. TX and RX are crossed. The firmware name says RS232, but this cable is not an RS-232 voltage port.
 
