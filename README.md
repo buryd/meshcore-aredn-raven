@@ -35,6 +35,24 @@ The ribbon is 3.3 V UART. TX and RX are crossed. The firmware name says RS232, b
 
 Hardware used in the Raven guide: WisBlock base RAK19007, WisBlock core RAK4631 (RAK4630), a LoRa antenna, and a Raspberry Pi with a PoE HAT. USB programs the radio. The GPIO UART carries bridge packets.
 
+## Parts
+
+Prices are before tax and shipping. The WisBlock kit is the only range, so the list totals **$263 to $269**. A microSD card for the Pi is extra and is usually under $10.
+
+Order the **US915** Arduino RAK4631, not the RUI3 board. The kit's small LoRa antenna is for the bench. The roof antenna replaces it. The pigtail is U.FL / MHF1 into the LoRa IPEX socket. An MHF4 plug and an RP-SMA connector will not fit.
+
+| Part | Price | Source |
+| --- | --- | --- |
+| Raspberry Pi 4 Model B, 2GB | $70 | [Rokland](https://store.rokland.com/collections/raspberry-pi-products) |
+| Raspberry Pi PoE+ HAT | $29 | [Adafruit](https://www.adafruit.com/product/5058) |
+| Raspberry Pi PoE+ injector | $25 | [Raspberry Pi](https://www.raspberrypi.com/products/poe-plus-injector/) |
+| WisBlock starter kit, RAK19007 + RAK4631 | $20–$26 | [RAKwireless](https://store.rakwireless.com/products/wisblock-starter-kit) |
+| LMR-240, 25 ft, N-male to SMA-male | $51 | [Cable Assemblies Now](https://www.amazon.com/Cable-Assemblies-Now-Connector-Connection/dp/B07TMQ5D48) |
+| U.FL to SMA-female pigtail, 8 in | $8 | [Proxicast](https://www.amazon.com/Proxicast-Low-Loss-Coaxial-Bluetooth-Antennas/dp/B09GJGNPQX) |
+| 915 MHz outdoor antenna, N-female | $35 | [Rokland](https://store.rokland.com/products/low-profile-6-dbi-n-female-omni-outdoor-915-mhz-antenna-for-helium-rak-miner-2-nebra-indoor-syncrob-it-bobcat) |
+| Lightning arrestor, N-male to N-female | $25 | [Rokland, RAK 910033](https://store.rokland.com/products/rakwireless-lightning-arrestor-n-male-n-female-0-2700-mhz-pid-910033) |
+| **Total** | **$263–$269** | |
+
 ## Radio
 
 Flash a serial-bridge image such as `RAK_4631_REPEATER_BRIDGE_RS232_SERIAL1`, then enable the bridge with [meshcore-cli](https://github.com/meshcore-dev/meshcore-cli):
